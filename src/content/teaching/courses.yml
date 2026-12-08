@@ -1,0 +1,44 @@
+# Carnegie Mellon University Silicon Valley
+# TODO(Leo): confirm roles/terms, add syllabus or course-page URLs and short descriptions, and list past courses
+# (e.g., Software Verification & Testing, which the old site listed, and 18-671 terms before Spring 2026) if you want them shown.
+courses:
+  - course_id: "18-664"
+    title: "Software Refactoring"
+    semester: "Fall"
+    year: 2026
+    role: "Instructor"
+    university: "Carnegie Mellon University Silicon Valley"
+    description: "Course for students in the Master of Science in Software Engineering program."
+    url: ""
+  - course_id: "18-668"
+    title: "Data Science for Software Engineering"
+    semester: "Fall"
+    year: 2026
+    role: "Instructor"
+    university: "Carnegie Mellon University Silicon Valley"
+    description: ""
+    url: ""
+  - course_id: "18-667"
+    title: "Foundations of Database Design (formerly 18-671)"
+    semester: "Current"
+    year: 2026
+    role: "Instructor"
+    university: "Carnegie Mellon University Silicon Valley"
+    description: "Graduate course in which students implement DBMS internals and extend the CapybaraDB teaching database. (TODO: confirm term.)"
+    url: ""
+  - course_id: "14-798"
+    title: "Practicum advising: Semantically-Guided Equality Saturation"
+    semester: "Current"
+    year: 2026
+    role: "Advisor"
+    university: "Carnegie Mellon University Silicon Valley"
+    description: "I advise CMU practicum teams; this is the current 14-798 team. (TODO: add a one-line project description and term.)"
+    url: ""
+  - course_id: "18-671"
+    title: "Foundations of Database Design (course number used through at least Spring 2026)"
+    semester: "Spring"
+    year: 2026
+    role: "Instructor"
+    university: "Carnegie Mellon University Silicon Valley"
+    description: "Same course, now numbered 18-667."
+    url: ""

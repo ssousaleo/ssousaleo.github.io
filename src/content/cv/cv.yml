@@ -1,0 +1,68 @@
+# TODO(Leo): the downloadable PDF (public/files/cv.pdf) is the old ~2020 CV. Replace it with a current CV.
+education:
+  - degree: "Ph.D. in Computer Science (Software Engineering)"
+    institution: "Pontifical Catholic University of Rio de Janeiro (PUC-Rio)"
+    year: "2014–2018"
+    description: "Thesis: Understanding How Developers Identify Design Problems in Practice. Advisor: Alessandro Garcia. Exchange program at the University of Southern California."
+  - degree: "M.S. in Computer Science"
+    institution: "Federal University of Goiás (UFG)"
+    year: "2012–2014"
+    description: "Thesis: A Service-Based Infrastructure for Evolution of Mutation Testing. Advisor: Cássio Leonardo Rodrigues."
+  - degree: "B.S. in Computer Science"
+    institution: "Federal University of Mato Grosso (UFMT)"
+    year: "2008–2011"
+    description: "Undergraduate thesis: WIKISENSE, a system for management of points of interest for the Android platform."
+
+experience:
+  - title: "Associate Teaching Professor"
+    organization: "Carnegie Mellon University Silicon Valley, Department of Electrical and Computer Engineering"
+    start_date: "February 2026"
+    end_date: "Present"
+    description: "Courses: 18-664 Software Refactoring, 18-668 Data Science for Software Engineering, 18-667 Foundations of Database Design. Advises practicum teams and student research projects."
+  - title: "Assistant Teaching Professor"
+    organization: "Carnegie Mellon University Silicon Valley, Department of Electrical and Computer Engineering"
+    start_date: "January 2020"
+    end_date: "February 2026"
+    description: "Joined CMU Silicon Valley in January 2020."
+  - title: "Co-founder"
+    organization: "TMind AI"
+    start_date: "TODO"
+    end_date: "Present"
+    description: "AI agents for clinical training."
+  - title: "Researcher and Developer"
+    organization: "OPUS Research Group, PUC-Rio"
+    start_date: "May 2016"
+    end_date: "December 2019"
+    description: "Gamified platform for virtual communities to prevent and combat Zika, Chikungunya, and Dengue (VazaZika)."
+  - title: "Researcher"
+    organization: "OPUS Research Group, PUC-Rio"
+    start_date: "March 2015"
+    end_date: "December 2019"
+    description: "CAReCo: Recommendation Systems for Collaborative Software Maintenance (funded by CAPES, Brazil)."
+  - title: "Researcher and Developer"
+    organization: "OPUS Research Group, PUC-Rio"
+    start_date: "May 2014"
+    end_date: "December 2015"
+    description: "VazaDengue platform for citizen reporting of Aedes breeding sites."
+
+skills:
+  - category: "Research"
+    items: ["Software engineering", "Large language models", "Empirical software engineering", "Quantitative and qualitative analysis"]
+  - category: "Programming"
+    items: ["Java", "C", "C++", "Python"]
+
+awards:
+  - title: "ACM SIGSOFT Distinguished Paper Award"
+    organization: "ICSE 2018"
+    year: 2018
+  - title: "Best Paper Award (called Distinguished Paper Award on the old site)"
+    organization: "SBCARS 2017"
+    year: 2017
+
+service:
+  - role: "Peer reviewer, Journal of Systems and Software"
+    organization: "Elsevier (from ORCID record)"
+    years: "2025"
+  - role: "Peer reviewer, Empirical Software Engineering"
+    organization: "Springer Nature (from ORCID record)"
+    years: "2019"
