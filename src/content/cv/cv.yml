@@ -1,4 +1,3 @@
-# TODO(Leo): the downloadable PDF (public/files/cv.pdf) is the old ~2020 CV. Replace it with a current CV.
 education:
   - degree: "Ph.D. in Computer Science (Software Engineering)"
     institution: "Pontifical Catholic University of Rio de Janeiro (PUC-Rio)"
@@ -28,7 +27,7 @@ experience:
     organization: "TMind AI"
     start_date: "TODO"
     end_date: "Present"
-    description: "AI agents for clinical training."
+    description: "AI-enabled mental health support: interdisciplinary development of AI-enabled software for mental health services, with emphasis on software architecture, AI integration, and collaboration with domain experts."
   - title: "Researcher and Developer"
     organization: "OPUS Research Group, PUC-Rio"
     start_date: "May 2016"
@@ -46,17 +45,31 @@ experience:
     description: "VazaDengue platform for citizen reporting of Aedes breeding sites."
 
 skills:
-  - category: "Research"
-    items: ["Software engineering", "Large language models", "Empirical software engineering", "Quantitative and qualitative analysis"]
+  - category: "Languages"
+    items: ["English", "Spanish", "Portuguese"]
   - category: "Programming"
-    items: ["Java", "C", "C++", "Python"]
+    items: ["Java", "Python", "C", "C++", "R", "JavaScript", "Object-oriented and functional programming"]
+  - category: "Software Engineering"
+    items: ["Software architecture", "Design patterns", "SOLID principles", "Refactoring", "Software testing", "Static analysis", "Code metrics", "Technical debt analysis"]
+  - category: "AI & Data Science"
+    items: ["Machine learning", "Exploratory data analysis", "Statistical hypothesis testing", "Feature engineering and selection", "Dimensionality reduction", "Imbalanced classification", "Model evaluation", "Genetic algorithms"]
+  - category: "AI Systems"
+    items: ["AI-enabled application design", "Training and inference pipelines", "Retrieval-augmented generation (RAG)", "LLM integration", "Sequence-model evaluation"]
+  - category: "Databases"
+    items: ["MySQL", "PostgreSQL", "HSQLDB", "SQLite", "Database design", "Query processing and optimization", "Indexing", "Transactions", "Schema migrations", "DBMS benchmarking"]
+  - category: "Web & Distributed Systems"
+    items: ["HTML", "CSS", "Spring Boot", "React", "Node.js", "Django", "REST APIs", "Microservices", "Event-driven architectures"]
+  - category: "Tools & Platforms"
+    items: ["Git", "GitHub", "Gradle", "CMake", "Flyway", "RefactoringMiner", "Jupyter notebooks", "PyGAD"]
+  - category: "Research & Teaching"
+    items: ["Empirical software engineering", "Experimental design", "Quantitative analysis", "Academic writing", "Curriculum design", "Project-based teaching", "Research supervision", "Technical consulting"]
 
 awards:
   - title: "ACM SIGSOFT Distinguished Paper Award"
-    organization: "ICSE 2018"
+    organization: 'ICSE 2018, "Identifying Design Problems in the Source Code: A Grounded Theory"'
     year: 2018
-  - title: "Best Paper Award (called Distinguished Paper Award on the old site)"
-    organization: "SBCARS 2017"
+  - title: "SBCARS Best Paper Award"
+    organization: 'SBCARS 2017, "Revealing design problems in stinky code: a mixed-method study"'
     year: 2017
 
 service:

@@ -1,5 +1,5 @@
 # Site configuration for Leonardo da Silva Sousa (Lumina template)
-# DRAFT preview: nothing here has been published. Items marked TODO(Leo) need your input.
+# Items marked TODO(Leo) need your input.
 
 site:
   title: "Leonardo da Silva Sousa"
@@ -14,7 +14,7 @@ profile:
   university: "Carnegie Mellon University Silicon Valley"
   # Both emails are shown (Leo, 2026-12-07).
   email: "leo.sousa@sv.cmu.edu"
-  avatar: "/images/portrait.jpg"   # TODO(Leo): old, low-resolution photo reused from the previous site; /images/portrait-alt.jpg is a sharper one from the same repo
+  avatar: "/images/portrait.jpg"   # new headshot from Leo (2026-12-07), square crop
   bio: "I am an Associate Teaching Professor in the Department of Electrical and Computer Engineering at Carnegie Mellon University Silicon Valley. My research is in software engineering and large language models."
   bio_short: "Software engineering and LLMs at CMU Silicon Valley."
 

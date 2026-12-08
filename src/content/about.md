@@ -16,7 +16,7 @@ Under my guidance, CMU students have built **HandyTalk**, a real-time American S
 
 ## Industry
 
-I am a co-founder of TMind AI, which builds AI agents for clinical training.
+I am a co-founder of TMind AI, which develops AI-enabled software for mental health services.
 
 ## Background
 
