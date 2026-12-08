@@ -25,7 +25,7 @@ experience:
     description: "Joined CMU Silicon Valley in January 2020."
   - title: "Co-founder"
     organization: "TMind AI"
-    start_date: "TODO"
+    start_date: ""  # TODO(Leo): TMind AI co-founder start date unknown
     end_date: "Present"
     description: "AI-enabled mental health support: interdisciplinary development of AI-enabled software for mental health services, with emphasis on software architecture, AI integration, and collaboration with domain experts."
   - title: "Researcher and Developer"

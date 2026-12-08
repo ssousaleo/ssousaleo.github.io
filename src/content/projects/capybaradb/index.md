@@ -8,4 +8,4 @@ date: 2026-05-01
 ---
 Development and evolution of an educational database management system, with emphasis on query processing and optimization, indexing, transaction management, and performance benchmarking.
 
-TODO(Leo): add GitHub link.
+<!-- TODO(Leo): add GitHub link. -->

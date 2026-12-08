@@ -8,4 +8,4 @@ date: 2026-04-01
 ---
 Development of distributed-system case studies exploring microservices, event-driven communication, distributed transactions, and deployment, supporting research and teaching in software architecture and system design.
 
-TODO(Leo): add repository links and course/term for each project.
+<!-- TODO(Leo): add repository links and course/term for each project. -->

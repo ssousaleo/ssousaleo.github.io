@@ -8,4 +8,4 @@ date: 2026-02-01
 ---
 Development of a ticketing-system case study for investigating architectural design flaws, refactoring a legacy monolith into microservices, and supporting software engineering education and automated assessment.
 
-TODO(Leo): add link.
+<!-- TODO(Leo): add link. -->

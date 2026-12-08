@@ -6,4 +6,5 @@ tags: ["gamification", "social networks", "public health"]
 featured: false
 date: 2017-01-01
 ---
-From the previous site. TODO(Leo): confirm status.
+From the previous site.
+<!-- TODO(Leo): confirm status. -->

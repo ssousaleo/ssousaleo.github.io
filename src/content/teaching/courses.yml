@@ -24,7 +24,7 @@ courses:
     year: 2026
     role: "Instructor"
     university: "Carnegie Mellon University Silicon Valley"
-    description: "Graduate course in which students implement DBMS internals and extend the CapybaraDB teaching database. (TODO: confirm term.)"
+    description: "Graduate course in which students implement DBMS internals and extend the CapybaraDB teaching database."
     url: ""
   - course_id: "14-798"
     title: "Practicum advising: Semantically-Guided Equality Saturation"
@@ -32,7 +32,7 @@ courses:
     year: 2026
     role: "Advisor"
     university: "Carnegie Mellon University Silicon Valley"
-    description: "I advise CMU practicum teams; this is the current 14-798 team. (TODO: add a one-line project description and term.)"
+    description: "I advise CMU practicum teams; this is the current 14-798 team."
     url: ""
   - course_id: "18-671"
     title: "Foundations of Database Design (course number used through at least Spring 2026)"
